@@ -73,7 +73,7 @@
     if (enquireForm) {
         enquireForm.addEventListener('submit', function (e) {
             e.preventDefault();
-            submitForm(enquireForm, 'enquire', enquireFormWrap, enquireSuccess);
+            submitForm(enquireForm, 'enquiry', enquireFormWrap, enquireSuccess);
         });
     }
 
